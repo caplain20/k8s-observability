@@ -1,0 +1,7 @@
+# Ne jamais publier les accès au cluster
+*kubeconfig*
+.kube/
+k3s.yaml
+# Ne jamais publier de secrets
+*.env
+secrets/
